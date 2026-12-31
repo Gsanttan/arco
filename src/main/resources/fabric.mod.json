@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "diamondbow",
+  "version": "${version}",
+  "name": "Arco de Diamante",
+  "description": "Arco de diamante que atira instantaneamente.",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": { "main": ["com.arcodiamante.DiamondBowMod"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4.1", "java": ">=25", "fabric-api": "*" }
+}

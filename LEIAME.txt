@@ -1,0 +1,18 @@
+ARCO DE DIAMANTE - Minecraft Java 26.4.1 (Fabric)
+
+COMPILAR (Windows)
+1. Instale o JDK 25 (ex.: https://adoptium.net).
+2. Extraia esta pasta, abra o terminal dentro dela e rode:  gradlew.bat build
+   (Linux/macOS: ./gradlew build)
+3. O mod aparece em build/libs/diamondbow-1.2.0.jar (não use o "-sources").
+
+INSTALAR
+Coloque o .jar e a Fabric API (versão 26.4.1) em .minecraft/mods.
+Em servidor, instale no servidor e em todos os jogadores.
+
+RECEITA (D = diamante, L = linha)
+   D D L
+   D D L
+   D D L
+
+Se der erro, copie a mensagem completa (a parte "What went wrong") e mande no chat.

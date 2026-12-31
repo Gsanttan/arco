@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": "minecraft:diamond",
+    "S": "minecraft:string"
+  },
+  "pattern": [
+    "DDS",
+    "DDS",
+    "DDS"
+  ],
+  "result": {
+    "id": "diamondbow:diamond_bow",
+    "count": 1
+  }
+}
