@@ -42,6 +42,12 @@ public class DiamondBowItem extends BowItem {
 
     @Override
     public ItemUseAnimation getUseAnimation(ItemStack stack) {
-        return ItemUseAnimation.NONE;
+        return ItemUseAnimation.BOW;
+    }
+
+    // Evita que o arco abaixe e suba na mão quando o desgaste muda, escondendo a animação
+    @Override
+    public boolean allowComponentsUpdateAnimation(Player player, InteractionHand hand, ItemStack oldStack, ItemStack newStack) {
+        return false;
     }
 }
